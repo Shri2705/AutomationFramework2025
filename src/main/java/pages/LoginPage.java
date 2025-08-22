@@ -3,6 +3,8 @@ package pages;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 
+import jdk.internal.org.jline.utils.Log;
+
 public class LoginPage {
 	private WebDriver driver;
 	private By usernameTextBox = By.id("Email");
@@ -23,7 +25,9 @@ public class LoginPage {
 		driver.findElement(usernameTextBox).sendKeys(password);
 
 	}
+	
 public void clickLogin() {
+	Log.info("Clicking logging button..");
 	driver.findElement(loginButton).click();
 	}
 }
